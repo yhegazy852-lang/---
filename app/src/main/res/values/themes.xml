@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.Ultra" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#F4FBF7</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>
